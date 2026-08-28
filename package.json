@@ -1,0 +1,29 @@
+{
+  "name": "bentobox",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@11.22.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "md4x": "^0.0.29",
+    "rangi": "^2.2.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "takumi-js": "^2.12.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "@vitejs/plugin-react": "^6.1.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.2"
+  },
+  "description": "Apple-style bento grid generator"
+}
